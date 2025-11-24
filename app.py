@@ -6,5 +6,13 @@ minutes_today = float(minutes_input)
 weekly_minutes = minutes_today * 7
 monthly_minutes = minutes_today * 30
 
-print("Projected weekly minutes:", weekly_minutes)
-print("Projected monthly minutes:", monthly_minutes)
+weekly_hours = weekly_minutes / 60
+monthly_hours = monthly_minutes / 60
+
+print("\n" + "═" * 50)
+print("         YOUR GYM SUMMARY")
+print("═" * 50)
+print(f"Today's workout       : {minutes_today} minutes")
+print(f"Projected this week   : {weekly_minutes:.0f} minutes ({weekly_hours:.1f} hours)")
+print(f"Projected this month  : {monthly_minutes:.0f} minutes ({monthly_hours:.1f} hours)")
+print("═" * 50)
